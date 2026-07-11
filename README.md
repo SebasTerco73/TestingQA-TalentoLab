@@ -8,7 +8,7 @@
 
 ## 📋 Descripción
 
-Desarrollo y validación de funcionalidades del sistema **Talento Lab Consultora** mediante historias de usuario y casos de prueba. El proyecto cubre el flujo completo desde el registro de candidatos hasta la postulación a ofertas laborales.
+Desarrollo y validación de funcionalidades del sistema **Talento Lab Consultora** mediante historias de usuario y casos de prueba. El proyecto cubre el flujo completo desde el registro de candidatos hasta la postulación a ofertas laborales. Uso de Jira para los sprint y zephyr para los casos de prueba.
 
 ---
 
